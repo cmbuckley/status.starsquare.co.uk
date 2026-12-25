@@ -55,8 +55,8 @@ importers:
         specifier: ^19.4.0
         version: 19.4.0(@types/node@26.0.0)(typescript@5.3.3)
       '@commitlint/config-conventional':
-        specifier: ^19.2.2
-        version: 19.2.2
+        specifier: ^21.3.0
+        version: 21.3.0
       '@commitlint/types':
         specifier: ^19.0.3
         version: 19.0.3
@@ -74,7 +74,7 @@ importers:
         version: 1.2.3(tailwindcss@4.2.4)
       '@jannajs/lint':
         specifier: 3.0.0-next.18
-        version: 3.0.0-next.18(@antfu/eslint-config@2.27.1(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@typescript-eslint/utils@8.59.0(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@vue/compiler-sfc@3.4.21)(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@commitlint/cli@19.4.0(@types/node@26.0.0)(typescript@5.3.3))(@commitlint/config-conventional@19.2.2)(@commitlint/types@19.0.3)(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(husky@9.1.5)(lint-staged@15.2.9)
+        version: 3.0.0-next.18(@antfu/eslint-config@2.27.1(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@typescript-eslint/utils@8.59.0(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@vue/compiler-sfc@3.4.21)(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@commitlint/cli@19.4.0(@types/node@26.0.0)(typescript@5.3.3))(@commitlint/config-conventional@21.3.0)(@commitlint/types@19.0.3)(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(husky@9.1.5)(lint-staged@15.2.9)
       '@tailwindcss/vite':
         specifier: ^4.2.4
         version: 4.2.4(vite@5.4.3(@types/node@26.0.0)(lightningcss@1.32.0))
@@ -418,9 +418,9 @@ packages:
     engines: {node: '>=v18'}
     hasBin: true
 
-  '@commitlint/config-conventional@19.2.2':
-    resolution: {integrity: sha512-mLXjsxUVLYEGgzbxbxicGPggDuyWNkf25Ht23owXIH+zV2pv1eJuzLK3t1gDY5Gp6pxdE60jZnWUY5cvgL3ufw==}
-    engines: {node: '>=v18'}
+  '@commitlint/config-conventional@21.3.0':
+    resolution: {integrity: sha512-jWTouDSbhDqlJyJCN3RW0v7nxhU28MsUb5Gsrp8An6W4Xqa3GkrvjMdRbnoVX7S8oVgHy12p8Pmq2r8PCPOQ7w==}
+    engines: {node: '>=22.12.0'}
 
   '@commitlint/config-validator@19.0.3':
     resolution: {integrity: sha512-2D3r4PKjoo59zBc2auodrSCaUnCSALCx54yveOFwwP/i2kfEAQrygwOleFWswLqK0UL/F9r07MFi5ev2ohyM4Q==}
@@ -481,6 +481,14 @@ packages:
   '@commitlint/types@19.0.3':
     resolution: {integrity: sha512-tpyc+7i6bPG9mvaBbtKUeghfyZSDgWquIDfMgqYtTbmZ9Y9VzEm2je9EYcQ0aoz5o7NvGS+rcDec93yO08MHYA==}
     engines: {node: '>=v18'}
+
+  '@commitlint/types@21.3.0':
+    resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
+    engines: {node: '>=22.12.0'}
+
+  '@conventional-changelog/template@1.4.2':
+    resolution: {integrity: sha512-yi7WlxTPq/SzXDCAKAo5IaaacwUh7qiWyosGKbnBrSUIs3gh/ygQ4kV1AQ7OoVDQBF9qmwGxpfvyEosws9abKQ==}
+    engines: {node: '>=22'}
 
   '@cspotcode/source-map-support@0.8.1':
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
@@ -1432,6 +1440,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@simple-libs/stream-utils@2.0.1':
+    resolution: {integrity: sha512-9UmAXNphfTtCuaecuE3TSfLxRL2v5Tc2N9DrAtGP0Zr/y6z3m3F/LytrO+8OvuxgV+W0vMrp2y7cOQEHmJAq3g==}
+    engines: {node: '>=22'}
+
   '@stylistic/eslint-plugin-js@2.6.4':
     resolution: {integrity: sha512-kx1hS3xTvzxZLdr/DCU/dLBE++vcP97sHeEFX2QXhk1Ipa4K1rzPOLw1HCbf4mU3s+7kHP5eYpDe+QteEOFLug==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -1934,6 +1946,10 @@ packages:
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
 
+  argue-cli@3.2.1:
+    resolution: {integrity: sha512-h8QG03KSAympQnbZe0k5h/mnQCCkoKO9rVQ0L+F99+NNTV4vm18Lq70WwIKE0aLN3mM1EUf42l960bl6Dd0jOw==}
+    engines: {node: '>=22'}
+
   array-ify@1.0.0:
     resolution: {integrity: sha512-c5AMf34bKdvPhQ7tBGhqkgKNUzMr4WUs+WDtC2ZUGOUncbxKMTvqxYctiseW3+L4bA8ec+GcZ6/A/FW4m8ukng==}
 
@@ -2213,13 +2229,18 @@ packages:
     resolution: {integrity: sha512-ROjNchA9LgfNMTTFSIWPzebCwOGFdgkEq45EnvvrmSLvCtAw0HSmrCs7/ty+wAeYUZyNay0YMUNYFTRL72PkBQ==}
     engines: {node: '>=16'}
 
-  conventional-changelog-conventionalcommits@7.0.2:
-    resolution: {integrity: sha512-NKXYmMR/Hr1DevQegFB4MwfM5Vv0m4UIxKZTTYuD98lpTknaZlSRrDOG4X7wIXpGkfsYxZTghUN+Qq+T0YQI7w==}
-    engines: {node: '>=16'}
+  conventional-changelog-conventionalcommits@10.4.3:
+    resolution: {integrity: sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==}
+    engines: {node: '>=22'}
 
   conventional-commits-parser@5.0.0:
     resolution: {integrity: sha512-ZPMl0ZJbw74iS9LuX9YIAiW8pfM5p3yh2o/NbXHbkFuZzY5jvdi5jFycEOkmBW5H5I7nA+D6f3UcsCLP2vvSEA==}
     engines: {node: '>=16'}
+    hasBin: true
+
+  conventional-commits-parser@7.1.6:
+    resolution: {integrity: sha512-24xPCpLfsfrvxODfeEQAWy075a3+3hmi2ROWTk8yTS9vM61gI2xhjDJzWAf/gfMG1dp+s9YipCbKAewD+QjBVA==}
+    engines: {node: '>=22'}
     hasBin: true
 
   convert-source-map@2.0.0:
@@ -5217,10 +5238,10 @@ snapshots:
       - '@types/node'
       - typescript
 
-  '@commitlint/config-conventional@19.2.2':
+  '@commitlint/config-conventional@21.3.0':
     dependencies:
-      '@commitlint/types': 19.0.3
-      conventional-changelog-conventionalcommits: 7.0.2
+      '@commitlint/types': 21.3.0
+      conventional-changelog-conventionalcommits: 10.4.3
 
   '@commitlint/config-validator@19.0.3':
     dependencies:
@@ -5314,6 +5335,13 @@ snapshots:
     dependencies:
       '@types/conventional-commits-parser': 5.0.0
       chalk: 5.3.0
+
+  '@commitlint/types@21.3.0':
+    dependencies:
+      conventional-commits-parser: 7.1.6
+      picocolors: 1.1.1
+
+  '@conventional-changelog/template@1.4.2': {}
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -5884,12 +5912,12 @@ snapshots:
   '@img/sharp-win32-x64@0.33.5':
     optional: true
 
-  '@jannajs/lint@3.0.0-next.18(@antfu/eslint-config@2.27.1(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@typescript-eslint/utils@8.59.0(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@vue/compiler-sfc@3.4.21)(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@commitlint/cli@19.4.0(@types/node@26.0.0)(typescript@5.3.3))(@commitlint/config-conventional@19.2.2)(@commitlint/types@19.0.3)(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(husky@9.1.5)(lint-staged@15.2.9)':
+  '@jannajs/lint@3.0.0-next.18(@antfu/eslint-config@2.27.1(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@typescript-eslint/utils@8.59.0(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@vue/compiler-sfc@3.4.21)(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@commitlint/cli@19.4.0(@types/node@26.0.0)(typescript@5.3.3))(@commitlint/config-conventional@21.3.0)(@commitlint/types@19.0.3)(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(husky@9.1.5)(lint-staged@15.2.9)':
     dependencies:
       '@antfu/eslint-config': 2.27.1(@eslint-react/eslint-plugin@1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@typescript-eslint/utils@8.59.0(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3))(@vue/compiler-sfc@3.4.21)(eslint-plugin-format@2.0.1(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-hooks@5.1.0-rc-fb9a90fa48-20240614(eslint@9.9.1(jiti@2.6.1)))(eslint-plugin-react-refresh@0.4.11(eslint@9.9.1(jiti@2.6.1)))(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3)
       '@antfu/ni': 0.22.4
       '@commitlint/cli': 19.4.0(@types/node@26.0.0)(typescript@5.3.3)
-      '@commitlint/config-conventional': 19.2.2
+      '@commitlint/config-conventional': 21.3.0
       '@commitlint/is-ignored': 19.2.2
       '@commitlint/types': 19.0.3
       '@eslint-react/eslint-plugin': 1.12.1(eslint@9.9.1(jiti@2.6.1))(typescript@5.3.3)
@@ -6054,6 +6082,8 @@ snapshots:
 
   '@rollup/rollup-win32-x64-msvc@4.21.2':
     optional: true
+
+  '@simple-libs/stream-utils@2.0.1': {}
 
   '@stylistic/eslint-plugin-js@2.6.4(eslint@9.9.1(jiti@2.6.1))':
     dependencies:
@@ -6636,6 +6666,8 @@ snapshots:
 
   argparse@2.0.1: {}
 
+  argue-cli@3.2.1: {}
+
   array-ify@1.0.0: {}
 
   array-union@2.1.0: {}
@@ -6937,9 +6969,9 @@ snapshots:
     dependencies:
       compare-func: 2.0.0
 
-  conventional-changelog-conventionalcommits@7.0.2:
+  conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
-      compare-func: 2.0.0
+      '@conventional-changelog/template': 1.4.2
 
   conventional-commits-parser@5.0.0:
     dependencies:
@@ -6947,6 +6979,11 @@ snapshots:
       is-text-path: 2.0.0
       meow: 12.1.1
       split2: 4.2.0
+
+  conventional-commits-parser@7.1.6:
+    dependencies:
+      '@simple-libs/stream-utils': 2.0.1
+      argue-cli: 3.2.1
 
   convert-source-map@2.0.0: {}
 
